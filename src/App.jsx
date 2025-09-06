@@ -12,7 +12,7 @@ import 'reactflow/dist/style.css';
 import Palette from './components/Palette';
 import CustomNode from './components/CustomNode';
 import CodeOutput from './components/CodeOutput';
-import NodeConfigurationModal from './components/NodeConfigurationModal';
+// import NodeConfigurationModal from './components/NodeConfigurationModal'; // Removed
 
 let id = 0;
 const getId = () => `dndnode_${id++}`;
@@ -175,7 +175,13 @@ function App() {
   return (
     <div className="flex h-screen font-sans bg-[var(--color-background)]">
       <ReactFlowProvider>
-        <Palette nodeTypes={nodeDefs} onClear={clearGraph} className="w-64 p-4 bg-[var(--color-surface)]" />
+        <Palette 
+          nodeTypes={nodeDefs} 
+          onClear={clearGraph} 
+          className="w-64 p-4 bg-[var(--color-surface)]"
+          selectedNode={selectedNode}
+          updateNodeParams={updateNodeParams}
+        />
         <main className="flex-1 relative p-4" ref={reactFlowWrapper}>
           <ReactFlow
             nodes={nodes}
@@ -195,11 +201,7 @@ function App() {
           </ReactFlow>
         </main>
         <CodeOutput code={pythonCode} className="w-64 p-4 bg-[var(--color-surface)]" />
-        <NodeConfigurationModal 
-          node={selectedNode}
-          onClose={() => setSelectedNode(null)}
-          onUpdate={updateNodeParams}
-        />
+        {/* NodeConfigurationModal Removed */}
       </ReactFlowProvider>
     </div>
   );
