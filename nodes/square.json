@@ -1,0 +1,8 @@
+{
+    "type": "Square",
+    "inputs": [],
+    "outputs": ["out"],
+    "params": {
+        "frequency": 440
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "type": "LowPassFilter",
+    "inputs": ["in"],
+    "outputs": ["out"],
+    "params": {
+        "cutoff_frequency": 1000
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "type": "Triangle",
+    "inputs": [],
+    "outputs": ["out"],
+    "params": {
+        "frequency": 440
+    }
+}

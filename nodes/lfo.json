@@ -1,0 +1,11 @@
+{
+    "type": "LFO",
+    "inputs": [],
+    "outputs": ["out"],
+    "params": {
+        "waveform": 440,
+        "rate": 100,
+        "offset": 1
+
+    }
+}

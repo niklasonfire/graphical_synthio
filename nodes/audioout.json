@@ -1,0 +1,8 @@
+{
+    "type": "AudioOut",
+    "inputs": ["in"],
+    "outputs": [],
+    "params": {
+        "pin": "board.A0"
+    }
+}

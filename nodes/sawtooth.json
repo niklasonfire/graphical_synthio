@@ -1,0 +1,8 @@
+{
+    "type": "Sawtooth",
+    "inputs": [],
+    "outputs": ["out"],
+    "params": {
+        "frequency": 440
+    }
+}

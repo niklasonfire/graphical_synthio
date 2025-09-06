@@ -1,0 +1,12 @@
+{
+    "type": "Envelope",
+    "inputs": ["in"],
+    "outputs": ["out"],
+    "params": {
+        "attack_time": 0.1,
+        "decay_time": 0.1,
+        "release_time": 0.2,
+        "attack_level": 1.0,
+        "sustain_level": 0.5
+    }
+}
