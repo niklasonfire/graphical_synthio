@@ -208,7 +208,7 @@ function App() {
             </button>
           </ReactFlow>
         </main>
-        <CodeOutput code={pythonCode} className="w-64 p-4 bg-[var(--color-surface)]" />
+        <CodeOutput code={pythonCode} className="w-96 p-4 bg-[var(--color-surface)]" />
         {/* NodeConfigurationModal Removed */}
       </ReactFlowProvider>
     </div>
