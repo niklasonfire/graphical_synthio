@@ -26,6 +26,7 @@ function App() {
   const [selectedNode, setSelectedNode] = useState(null);
 
   const reactFlowNodeTypes = useMemo(() => ({ custom: CustomNode }), []);
+  const proOptions = { hideAttribution: true };
 
   // Load node definitions
   useEffect(() => {
@@ -195,9 +196,16 @@ function App() {
             onNodeClick={onNodeClick}
             nodeTypes={reactFlowNodeTypes}
             fitView
+            proOptions={proOptions}
           >
             <Background />
             <Controls />
+            <button 
+              onClick={clearGraph}
+              className="absolute bottom-4 right-4 bg-[var(--color-panel-header)] hover:bg-[var(--color-accent)] text-[var(--color-text-primary)] font-bold py-2 px-4 rounded text-sm"
+            >
+              Clear Graph
+            </button>
           </ReactFlow>
         </main>
         <CodeOutput code={pythonCode} className="w-64 p-4 bg-[var(--color-surface)]" />

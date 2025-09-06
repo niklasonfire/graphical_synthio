@@ -7,6 +7,9 @@
     --color-accent: #00aaff;
     --color-text-primary: #f4f4f5; /* zinc-100 */
     --color-text-secondary: #a1a1aa; /* zinc-400 */
+    --scrollbar-track-color: #2a2a2a; /* color-surface */
+    --scrollbar-thumb-color: #52525b; /* color-node-border */
+    --scrollbar-thumb-hover-color: #00aaff; /* color-accent */
 }
 
 @tailwind base;
@@ -69,4 +72,24 @@ body {
 .react-flow__edge-path {
     stroke: var(--color-accent); /* Accent color for connections */
     stroke-width: 2;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--scrollbar-track-color);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb-color);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--scrollbar-thumb-hover-color);
 }
